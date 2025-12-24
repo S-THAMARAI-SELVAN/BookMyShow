@@ -1,0 +1,49 @@
+.post-card {
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+.post-card-header {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+}
+.post-card-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  margin-right: 10px;
+  border: 1px solid #dbdbdb;
+}
+.post-card-username {
+  font-weight: 600;
+  margin-right: 8px;
+}
+.post-card-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  background: #fafafa;
+}
+.post-card-body {
+  padding: 12px;
+}
+.post-card-actions {
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+.post-card-caption {
+  margin-bottom: 8px;
+}
+.post-card-comments {
+  color: #555;
+  font-size: 0.98rem;
+}
+.post-card-comment {
+  margin-bottom: 4px;
+}
